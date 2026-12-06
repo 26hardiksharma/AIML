@@ -13,5 +13,3 @@ agent = Agent(
     instructions = ["Use given tools whenever necessary. Format your response using markdown and use tables wherever possible."],
     markdown = True
 )
-
-agent.print_response("Share the top stock in India and its analyst recommendations.")
